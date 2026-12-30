@@ -1155,3 +1155,11 @@ body {
 .lab-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.lab-row .rail-btn{flex:1 0 30%;min-height:38px}
 .step-cell{position:relative}.step-cell::after{content:attr(data-nudge);position:absolute;left:0;right:0;top:12px;text-align:center;pointer-events:none;color:#113047;font:700 1rem monospace}
 .lab{max-height:calc(100vh - 70px);overflow:auto}.lab .chop{display:block;width:100%;height:80px;margin-top:12px;background:#071622;border-radius:6px;touch-action:none;cursor:crosshair}
+
+/* fix: mode buttons must stay inside their zone */
+.insp-modes{display:grid;grid-template-columns:repeat(3,auto);gap:3px}
+.insp-mode-btn{padding-left:6px;padding-right:6px;white-space:nowrap}
+.inspector-strip .insp-ctx{min-width:max-content;padding-right:8px}
+/* fix: fixed-width readouts so the output meter never resizes */
+.m-box{width:4.6rem;flex:none}
+.m-box strong{font-variant-numeric:tabular-nums;white-space:nowrap}

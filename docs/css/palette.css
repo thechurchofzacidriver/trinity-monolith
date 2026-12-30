@@ -1,0 +1,48 @@
+/* =========================================================================
+   TRINITY MONOLITH P0.7 — REFINED 6-COLOR SEMANTIC HARDWARE PALETTE
+   Dieter Rams x AlphaTheta / TORAIZ inspired (independent open-source)
+   ========================================================================= */
+:root {
+  --cool-blue: #113047;
+  --cool-blue-deep: #0b2030;
+  --macadamia: #fbf0d8;
+  --macadamia-dim: #e9dcc0;
+  --light-grayish: #739ab9;
+  --coral: #e86f51;
+  --redwood: #b02a29;
+  --burnt-umber: #6d120b;
+
+  --cb-90: rgba(17, 48, 71, 0.90);
+  --cb-70: rgba(17, 48, 71, 0.70);
+  --cb-45: rgba(17, 48, 71, 0.45);
+  --cb-22: rgba(17, 48, 71, 0.22);
+  --cb-12: rgba(17, 48, 71, 0.12);
+
+  --mac-85: rgba(251, 240, 216, 0.85);
+  --mac-35: rgba(251, 240, 216, 0.35);
+  --mac-15: rgba(251, 240, 216, 0.15);
+
+  --lg-65: rgba(115, 154, 185, 0.65);
+  --lg-40: rgba(115, 154, 185, 0.40);
+  --lg-22: rgba(115, 154, 185, 0.22);
+  --lg-10: rgba(115, 154, 185, 0.10);
+
+  --coral-85: rgba(232, 111, 81, 0.85);
+  --coral-55: rgba(232, 111, 81, 0.55);
+  --coral-28: rgba(232, 111, 81, 0.28);
+
+  --rw-80: rgba(176, 42, 41, 0.80);
+  --rw-50: rgba(176, 42, 41, 0.50);
+  --rw-25: rgba(176, 42, 41, 0.25);
+
+  --bu-80: rgba(109, 18, 11, 0.80);
+  --bu-45: rgba(109, 18, 11, 0.45);
+
+  --font-display: 'Segoe UI', 'Helvetica Neue', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Cascadia Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace;
+
+  --r-chassis: 12px;
+  --r-panel: 8px;
+  --r-pad: 6px;
+  --r-btn: 4px;
+}
